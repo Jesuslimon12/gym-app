@@ -172,6 +172,11 @@
     "date": "Fecha",
     "noData": "Sin datos de progreso"
   },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  },
   "myPayments": {
     "title": "Mis Pagos",
     "membership": "Membresía",

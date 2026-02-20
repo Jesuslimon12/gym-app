@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-primary: #3b82f6;
   --color-primary-dark: #2563eb;
@@ -27,4 +29,9 @@ body {
   font-family: system-ui, -apple-system, sans-serif;
   background-color: #fafafa;
   color: #09090b;
+}
+
+.dark body {
+  background-color: #09090b;
+  color: #fafafa;
 }

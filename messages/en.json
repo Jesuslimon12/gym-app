@@ -172,6 +172,11 @@
     "date": "Date",
     "noData": "No progress data"
   },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
   "myPayments": {
     "title": "My Payments",
     "membership": "Membership",
