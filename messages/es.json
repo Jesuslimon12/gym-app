@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "dashboard": "Panel",
+    "clients": "Clientes",
+    "membership_plans": "Planes de Membresía",
+    "membership_payments": "Pagos de Membresía",
+    "exercises": "Ejercicios",
+    "routines": "Rutinas",
+    "assign_routines": "Asignar Rutinas",
+    "products": "Productos",
+    "product_sales": "Ventas",
+    "my_routines": "Mis Rutinas",
+    "my_progress": "Mi Progreso",
+    "my_payments": "Mis Pagos"
+  },
+  "auth": {
+    "login": "Iniciar Sesión",
+    "logout": "Cerrar Sesión",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "loginError": "Correo o contraseña incorrectos",
+    "welcome": "Bienvenido al Gimnasio"
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "create": "Crear",
+    "back": "Regresar",
+    "search": "Buscar",
+    "loading": "Cargando...",
+    "noResults": "Sin resultados",
+    "actions": "Acciones",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "yes": "Sí",
+    "no": "No",
+    "name": "Nombre",
+    "description": "Descripción",
+    "price": "Precio",
+    "status": "Estado",
+    "date": "Fecha",
+    "notes": "Notas",
+    "required": "Requerido",
+    "confirmDelete": "¿Estás seguro de eliminar este registro?",
+    "success": "Operación exitosa",
+    "error": "Ocurrió un error"
+  },
+  "dashboard": {
+    "totalClients": "Total Clientes",
+    "activeMembers": "Miembros Activos",
+    "revenueMonth": "Ingresos del Mes",
+    "totalSales": "Ventas Totales"
+  },
+  "clients": {
+    "title": "Clientes",
+    "new": "Nuevo Cliente",
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "email": "Correo",
+    "phone": "Teléfono",
+    "birthDate": "Fecha de Nacimiento",
+    "membershipStatus": "Estado Membresía",
+    "active": "Activo",
+    "expired": "Vencida",
+    "noMembership": "Sin membresía",
+    "tabs": {
+      "info": "Información",
+      "routines": "Rutinas",
+      "progress": "Progreso",
+      "payments": "Pagos"
+    }
+  },
+  "membershipPlans": {
+    "title": "Planes de Membresía",
+    "new": "Nuevo Plan",
+    "name": "Nombre del Plan",
+    "duration": "Duración",
+    "price": "Precio",
+    "description": "Descripción",
+    "durations": {
+      "1_day": "1 Día",
+      "1_week": "1 Semana",
+      "1_month": "1 Mes",
+      "3_months": "3 Meses",
+      "6_months": "6 Meses",
+      "1_year": "1 Año"
+    }
+  },
+  "membershipPayments": {
+    "title": "Pagos de Membresía",
+    "new": "Registrar Pago",
+    "client": "Cliente",
+    "plan": "Plan",
+    "amount": "Monto Pagado",
+    "startDate": "Fecha Inicio",
+    "expiryDate": "Fecha Vencimiento",
+    "paidAt": "Fecha de Pago",
+    "operator": "Operador"
+  },
+  "exercises": {
+    "title": "Ejercicios",
+    "new": "Nuevo Ejercicio",
+    "name": "Nombre",
+    "muscleGroup": "Grupo Muscular",
+    "videoUrl": "URL del Video",
+    "muscleGroups": {
+      "chest": "Pecho",
+      "back": "Espalda",
+      "shoulders": "Hombros",
+      "biceps": "Bíceps",
+      "triceps": "Tríceps",
+      "forearms": "Antebrazos",
+      "abs": "Abdomen",
+      "quadriceps": "Cuádriceps",
+      "hamstrings": "Isquiotibiales",
+      "glutes": "Glúteos",
+      "calves": "Pantorrillas",
+      "full_body": "Cuerpo Completo",
+      "cardio": "Cardio"
+    }
+  },
+  "routines": {
+    "title": "Rutinas",
+    "new": "Nueva Rutina",
+    "name": "Nombre de la Rutina",
+    "exercises": "Ejercicios",
+    "sets": "Series",
+    "reps": "Repeticiones",
+    "rest": "Descanso (seg)",
+    "addExercise": "Agregar Ejercicio",
+    "dragToReorder": "Arrastra para reordenar"
+  },
+  "assignRoutines": {
+    "title": "Asignar Rutinas",
+    "client": "Cliente",
+    "routine": "Rutina",
+    "assign": "Asignar"
+  },
+  "products": {
+    "title": "Productos",
+    "new": "Nuevo Producto",
+    "name": "Nombre",
+    "price": "Precio",
+    "stock": "Stock",
+    "description": "Descripción"
+  },
+  "productSales": {
+    "title": "Ventas de Productos",
+    "new": "Nueva Venta",
+    "client": "Cliente (opcional)",
+    "product": "Producto",
+    "quantity": "Cantidad",
+    "total": "Total",
+    "addItem": "Agregar Producto"
+  },
+  "myRoutines": {
+    "title": "Mis Rutinas",
+    "startWorkout": "Iniciar Entrenamiento",
+    "logWorkout": "Registrar Ejercicio",
+    "sets": "Series",
+    "reps": "Reps",
+    "weight": "Peso (kg)",
+    "bodyweight": "Peso Corporal",
+    "completed": "¡Entrenamiento completado!"
+  },
+  "myProgress": {
+    "title": "Mi Progreso",
+    "selectExercise": "Seleccionar Ejercicio",
+    "maxWeight": "Peso Máximo (kg)",
+    "date": "Fecha",
+    "noData": "Sin datos de progreso"
+  },
+  "myPayments": {
+    "title": "Mis Pagos",
+    "membership": "Membresía",
+    "purchases": "Compras",
+    "plan": "Plan",
+    "amount": "Monto",
+    "date": "Fecha",
+    "expires": "Vence",
+    "status": "Estado"
+  }
+}

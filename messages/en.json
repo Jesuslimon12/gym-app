@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "clients": "Clients",
+    "membership_plans": "Membership Plans",
+    "membership_payments": "Membership Payments",
+    "exercises": "Exercises",
+    "routines": "Routines",
+    "assign_routines": "Assign Routines",
+    "products": "Products",
+    "product_sales": "Sales",
+    "my_routines": "My Routines",
+    "my_progress": "My Progress",
+    "my_payments": "My Payments"
+  },
+  "auth": {
+    "login": "Sign In",
+    "logout": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "loginError": "Incorrect email or password",
+    "welcome": "Welcome to the Gym"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "create": "Create",
+    "back": "Back",
+    "search": "Search",
+    "loading": "Loading...",
+    "noResults": "No results",
+    "actions": "Actions",
+    "active": "Active",
+    "inactive": "Inactive",
+    "yes": "Yes",
+    "no": "No",
+    "name": "Name",
+    "description": "Description",
+    "price": "Price",
+    "status": "Status",
+    "date": "Date",
+    "notes": "Notes",
+    "required": "Required",
+    "confirmDelete": "Are you sure you want to delete this record?",
+    "success": "Operation successful",
+    "error": "An error occurred"
+  },
+  "dashboard": {
+    "totalClients": "Total Clients",
+    "activeMembers": "Active Members",
+    "revenueMonth": "Monthly Revenue",
+    "totalSales": "Total Sales"
+  },
+  "clients": {
+    "title": "Clients",
+    "new": "New Client",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "birthDate": "Date of Birth",
+    "membershipStatus": "Membership Status",
+    "active": "Active",
+    "expired": "Expired",
+    "noMembership": "No membership",
+    "tabs": {
+      "info": "Info",
+      "routines": "Routines",
+      "progress": "Progress",
+      "payments": "Payments"
+    }
+  },
+  "membershipPlans": {
+    "title": "Membership Plans",
+    "new": "New Plan",
+    "name": "Plan Name",
+    "duration": "Duration",
+    "price": "Price",
+    "description": "Description",
+    "durations": {
+      "1_day": "1 Day",
+      "1_week": "1 Week",
+      "1_month": "1 Month",
+      "3_months": "3 Months",
+      "6_months": "6 Months",
+      "1_year": "1 Year"
+    }
+  },
+  "membershipPayments": {
+    "title": "Membership Payments",
+    "new": "Register Payment",
+    "client": "Client",
+    "plan": "Plan",
+    "amount": "Amount Paid",
+    "startDate": "Start Date",
+    "expiryDate": "Expiry Date",
+    "paidAt": "Payment Date",
+    "operator": "Operator"
+  },
+  "exercises": {
+    "title": "Exercises",
+    "new": "New Exercise",
+    "name": "Name",
+    "muscleGroup": "Muscle Group",
+    "videoUrl": "Video URL",
+    "muscleGroups": {
+      "chest": "Chest",
+      "back": "Back",
+      "shoulders": "Shoulders",
+      "biceps": "Biceps",
+      "triceps": "Triceps",
+      "forearms": "Forearms",
+      "abs": "Abs",
+      "quadriceps": "Quadriceps",
+      "hamstrings": "Hamstrings",
+      "glutes": "Glutes",
+      "calves": "Calves",
+      "full_body": "Full Body",
+      "cardio": "Cardio"
+    }
+  },
+  "routines": {
+    "title": "Routines",
+    "new": "New Routine",
+    "name": "Routine Name",
+    "exercises": "Exercises",
+    "sets": "Sets",
+    "reps": "Reps",
+    "rest": "Rest (sec)",
+    "addExercise": "Add Exercise",
+    "dragToReorder": "Drag to reorder"
+  },
+  "assignRoutines": {
+    "title": "Assign Routines",
+    "client": "Client",
+    "routine": "Routine",
+    "assign": "Assign"
+  },
+  "products": {
+    "title": "Products",
+    "new": "New Product",
+    "name": "Name",
+    "price": "Price",
+    "stock": "Stock",
+    "description": "Description"
+  },
+  "productSales": {
+    "title": "Product Sales",
+    "new": "New Sale",
+    "client": "Client (optional)",
+    "product": "Product",
+    "quantity": "Quantity",
+    "total": "Total",
+    "addItem": "Add Product"
+  },
+  "myRoutines": {
+    "title": "My Routines",
+    "startWorkout": "Start Workout",
+    "logWorkout": "Log Exercise",
+    "sets": "Sets",
+    "reps": "Reps",
+    "weight": "Weight (kg)",
+    "bodyweight": "Bodyweight",
+    "completed": "Workout completed!"
+  },
+  "myProgress": {
+    "title": "My Progress",
+    "selectExercise": "Select Exercise",
+    "maxWeight": "Max Weight (kg)",
+    "date": "Date",
+    "noData": "No progress data"
+  },
+  "myPayments": {
+    "title": "My Payments",
+    "membership": "Membership",
+    "purchases": "Purchases",
+    "plan": "Plan",
+    "amount": "Amount",
+    "date": "Date",
+    "expires": "Expires",
+    "status": "Status"
+  }
+}
